@@ -1,0 +1,9 @@
+Verification Notes
+
+- The final selected heat-sink geometry is the filleted D12 configuration in Aluminum 6061-T6.
+- Stage 1 was evaluated in ANSYS Discovery using a prescribed convection coefficient of 10 W/(m²·K) at 25°C with a total heat input of 18 W.
+- A supplementary tetrahedral mesh of the final D12 solid geometry was generated in Autodesk Inventor for visualization purposes. This mesh contained approximately 180,534 nodes and 105,134 elements. It is not the mesh used by ANSYS Discovery for the thermal or CHT calculations.
+- Stage 2 numerical resolution was assessed in ANSYS Discovery using the default/coarse solution and local-fidelity settings of 0.5 mm and 0.3 mm.
+- The 0.3 mm case represents the highest feasible fidelity investigated. Formal grid independence was not demonstrated because the solution remained sensitive to further refinement and additional refinement was limited by available GPU/computational resources.
+- The refined Stage 2 pressure field is provided as a total-pressure contour for qualitative interpretation. A verified plane-averaged inlet-to-outlet pressure-drop value was not extracted from the final refined case.
+- Temperature, velocity, and total-pressure contour images corresponding to the refined Stage 2 analysis are included in this folder for documentation and reproducibility.
