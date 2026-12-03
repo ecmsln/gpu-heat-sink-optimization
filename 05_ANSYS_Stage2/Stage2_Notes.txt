@@ -1,0 +1,27 @@
+Stage 2 Simulation Notes
+
+The final selected heat-sink geometry was evaluated using conjugate heat transfer in ANSYS Discovery.
+
+Three spatial-resolution levels were investigated:
+- Default / coarse resolution
+- 0.5 mm local fidelity
+- 0.3 mm local fidelity
+
+The 0.3 mm case represents the highest feasible Stage 2 refinement investigated in this study.
+
+Although the model was solved sufficiently to obtain the final temperature, velocity, and total-pressure contour results, the complete 0.3 mm ANSYS Discovery project file could not be saved with the full Explore results because the simulation exceeded the available GPU memory during continued solving/result persistence. The workstation used an NVIDIA GeForce RTX 4060 GPU.
+
+Therefore, the final 0.3 mm result images are provided separately in:
+
+07_Result_Images/Stage2/
+
+The included result images contain:
+- Final Stage 2 temperature contour
+- Final Stage 2 velocity-magnitude contour
+- Final Stage 2 total-pressure contour
+
+These images correspond to the highest-feasible-fidelity Stage 2 case reported in the final report.
+
+The 0.5 mm and default/coarse Stage 2 simulation files are included for reference and for documenting the resolution-sensitivity study.
+
+The absence of the complete 0.3 mm result-containing Discovery file is a computational-resource limitation and should not be interpreted as a claim of grid independence. The 0.3 mm case is reported only as the highest feasible fidelity investigated.
